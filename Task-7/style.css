@@ -1,0 +1,15 @@
+p {
+  color: black;
+}
+
+.note {
+  color: blue;
+}
+
+#hint {
+  color: green;
+}
+
+.box {
+  color: red;
+}
