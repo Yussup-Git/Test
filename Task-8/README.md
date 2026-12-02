@@ -1,0 +1,2 @@
+При применении content-box, ширина card будет выходить за container (к 320px сверху добавляются padding и border)
+При применении border-box, ширина равномерно встаёт под размеры container (padding и border входят в 320px, контент сжимается сам)
