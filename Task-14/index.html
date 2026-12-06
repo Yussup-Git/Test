@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог товаров</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#">Каталог</a>
+    <nav aria-label="Навигация">
+      <a href="#about">Описание</a>
+      <a href="#filters">Фильтры</a>
+      <a href="#smartphones">Смартфоны</a>
+      <a href="#charging">Зарядка</a>
+      <a href="#cases">Чехлы</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro" id="about">
+      <h1>Каталог товаров</h1>
+      <p>Смартфоны, зарядки и чехлы</p>
+    </section>
+
+    <section class="filters" id="filters">
+      <h2>Фильтры</h2>
+      <p class="filters-note">Поиск по товарам пока не подключён</p>
+      <div class="filters-list">
+        <button type="button" class="filter-btn" disabled>Все</button>
+        <button type="button" class="filter-btn" disabled>Смартфоны</button>
+        <button type="button" class="filter-btn" disabled>Зарядка</button>
+        <button type="button" class="filter-btn" disabled>Чехлы</button>
+      </div>
+    </section>
+
+    <section class="catalog" aria-label="Карточки каталога">
+      <article class="card" id="smartphones">
+        <span class="badge badge-new">Новинка</span>
+        <img src="./image webp/iPhone 20.webp" alt="Смартфон iPhone 20">
+        <h2>iPhone 20</h2>
+        <p>Базовая модель для повседневных задач</p>
+        <button type="button" class="btn">Купить</button>
+      </article>
+
+      <article class="card">
+        <span class="badge">Хит</span>
+        <img src="./image webp/iPhone 20 Air.webp" alt="Смартфон iPhone 20 Air">
+        <h2>iPhone 20 Air</h2>
+        <p>Тонкий и лёгкий корпус</p>
+        <button type="button" class="btn">Купить</button>
+      </article>
+
+      <article class="card">
+        <span class="badge">Pro</span>
+        <img src="./image webp/iPhone 20 Pro.webp" alt="Смартфон iPhone 20 Pro">
+        <h2>iPhone 20 Pro</h2>
+        <p>Расширенные возможности камеры и экрана</p>
+        <button type="button" class="btn" disabled>Нет в наличии</button>
+      </article>
+
+      <article class="card">
+        <span class="badge">Выгодно</span>
+        <img src="./image webp/iPhone 20E.webp" alt="Смартфон iPhone 20E">
+        <h2>iPhone 20E</h2>
+        <p>Хороший вариант с камерой, быстрой работой и привычным форматом</p>
+        <button type="button" class="btn">Купить</button>
+      </article>
+
+      <article class="card" id="charging">
+        <span class="badge">Аксессуары</span>
+        <img src="./image webp/MagSafe Charger.webp" alt="Зарядное устройство MagSafe Charger">
+        <h2>MagSafe Charger</h2>
+        <p>Магнитная беспроводная зарядка</p>
+        <button type="button" class="btn">Купить</button>
+      </article>
+
+      <article class="card" id="cases">
+        <span class="badge">Защита</span>
+        <img src="./image webp/Clear Case.webp" alt="Чехол Clear Case">
+        <h2>Clear Case</h2>
+        <p>Прозрачный чехол для защиты корпуса</p>
+        <button type="button" class="btn">Купить</button>
+      </article>
+
+      <article class="card">
+        <span class="badge">Часы</span>
+        <img src="./image webp/Apple Watch.webp" alt="Смарт-часы Apple Watch">
+        <h2>apple Watch</h2>
+        <p>Уведомления, тренировки и пульс на запястье</p>
+        <button type="button" class="btn">Купить</button>
+      </article>
+
+      <article class="card">
+        <span class="badge">Аудио</span>
+        <img src="./image webp/AirPods.webp" alt="Беспроводные наушники AirPods">
+        <h2>AirPods</h2>
+        <p>Беспроводные наушники для музыки и звонков</p>
+        <button type="button" class="btn">Купить</button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© Каталог товаров. Смартфоны, зарядки и аксессуары</p>
+  </footer>
+</body>
+</html>
