@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Smart Service — сервис подбора смартфонов, зарядных устройств, чехлов и аксессуаров с быстрой формой заявки.">
+  <title>Smart Service — подбор техники и аксессуаров</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#">Smart Service</a>
+    <nav aria-label="Основная навигация">
+      <a href="#about">О сервисе</a>
+      <a href="#benefits">Преимущества</a>
+      <a href="#catalog">Позиции</a>
+      <a href="#request">Заявка</a>
+      <a href="#footer">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro" id="about">
+      <h1>Smart Service</h1>
+      <p>Сервис подбора смартфонов, зарядных устройств, чехлов и аксессуаров с проверкой совместимости под ваши задачи</p>
+    </section>
+
+    <section class="benefits" id="benefits" aria-label="Преимущества сервиса">
+      <h2>Преимущества сервиса</h2>
+      <ul class="benefits-list">
+        <li class="benefit-item">
+          <h3>Подбор за 1 день</h3>
+          <p>Помогаем выбрать модель или аксессуар без лишних характеристик и переплат</p>
+        </li>
+        <li class="benefit-item">
+          <h3>Проверка совместимости</h3>
+          <p>Сверяем зарядки, чехлы и гарнитуры с конкретной моделью устройства</p>
+        </li>
+        <li class="benefit-item">
+          <h3>Понятные условия</h3>
+          <p>Сразу указываем наличие и помогаем оформить заявку в пару кликов</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="catalog-section" id="catalog">
+      <div class="section-head">
+        <h2>Каталог и подбор</h2>
+      </div>
+
+      <div class="catalog">
+        <article class="card">
+          <span class="badge">Новинка</span>
+          <img src="./image webp/iPhone 20.webp" alt="Смартфон iPhone 20">
+          <h3>iPhone 20</h3>
+          <p>Базовая модель для повседневных задач, связи и фото</p>
+          <a class="btn" href="#request">Оставить заявку</a>
+        </article>
+
+        <article class="card">
+          <span class="badge">Хит</span>
+          <img src="./image webp/iPhone 20 Air.webp" alt="Смартфон iPhone 20 Air">
+          <h3>iPhone 20 Air</h3>
+          <p>Тонкий и лёгкий корпус для тех, кто ценит компактность</p>
+          <a class="btn" href="#request">Оставить заявку</a>
+        </article>
+
+        <article class="card">
+          <span class="badge">Pro</span>
+          <img src="./image webp/iPhone 20 Pro.webp" alt="Смартфон iPhone 20 Pro">
+          <h3>iPhone 20 Pro</h3>
+          <p>Расширенные возможности камеры и дисплея для работы и съёмки</p>
+          <span class="btn btn-disabled" aria-disabled="true">Нет в наличии</span>
+        </article>
+
+        <article class="card">
+          <span class="badge">Выгодно</span>
+          <img src="./image webp/iPhone 20E.webp" alt="Смартфон iPhone 20E">
+          <h3>iPhone 20E</h3>
+          <p>Практичный вариант с хорошей камерой и привычным форматом</p>
+          <a class="btn" href="#request">Оставить заявку</a>
+        </article>
+
+        <article class="card">
+          <span class="badge">Аксессуары</span>
+          <img src="./image webp/MagSafe Charger.webp" alt="Зарядное устройство MagSafe Charger">
+          <h3>MagSafe Charger</h3>
+          <p>Магнитная беспроводная зарядка для быстрой подзарядки на столе</p>
+          <a class="btn" href="#request">Оставить заявку</a>
+        </article>
+
+        <article class="card">
+          <span class="badge">Защита</span>
+          <img src="./image webp/Clear Case.webp" alt="Чехол Clear Case">
+          <h3>Clear Case</h3>
+          <p>Прозрачный чехол для защиты корпуса от царапин и падений</p>
+          <a class="btn" href="#request">Оставить заявку</a>
+        </article>
+
+        <article class="card">
+          <span class="badge">Часы</span>
+          <img src="./image webp/Apple Watch.webp" alt="Смарт-часы Apple Watch">
+          <h3>Apple Watch</h3>
+          <p>Уведомления, тренировки и отслеживание активности на запястье</p>
+          <a class="btn" href="#request">Оставить заявку</a>
+        </article>
+
+        <article class="card">
+          <span class="badge">Аудио</span>
+          <img src="./image webp/AirPods.webp" alt="Беспроводные наушники AirPods">
+          <h3>AirPods</h3>
+          <p>Беспроводные наушники для музыки, звонков и поездок</p>
+          <a class="btn" href="#request">Оставить заявку</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="request-section" id="request">
+      <h2>Форма заявки</h2>
+      <p class="request-note">Заполните поля ниже — форма проверяет обязательные данные перед отправкой</p>
+
+      <form class="request-form" action="#" method="post">
+        <div class="form-field">
+          <label for="user-name">Ваше имя</label>
+          <input id="user-name" name="name" type="text" placeholder="Например, Серик" minlength="2" required>
+        </div>
+
+        <div class="form-field">
+          <label for="user-email">Электронная почта</label>
+          <input id="user-email" name="email" type="email" placeholder="name@example.com" required>
+        </div>
+
+        <div class="form-field">
+          <label for="service-topic">Что вас интересует</label>
+          <select id="service-topic" name="topic" required>
+            <option value="">Выберите направление</option>
+            <option value="smartphones">Подбор смартфона</option>
+            <option value="charging">Зарядные устройства</option>
+            <option value="cases">Чехлы и защита</option>
+            <option value="accessories">Часы и наушники</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="user-comment">Комментарий к заявке</label>
+          <textarea id="user-comment" name="comment" rows="4" placeholder="Укажите модель устройства или пожелания"></textarea>
+        </div>
+
+        <button class="btn submit-btn" type="submit">Отправить заявку</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <p>© Smart Service — сервис подбора техники и аксессуаров. Контакты: support@smartservice.example</p>
+  </footer>
+</body>
+</html>
